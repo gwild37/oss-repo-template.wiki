@@ -1,0 +1,2 @@
+# Project Ideas
+> I would want to work on a text editor or IDE like Atom or Eclipse. One thing I really appreciate are auto-complete functions and macros that make writing repetitive code a lot easier. I would want to add support for more languages, like C which has different for loop structure than C++, meaning I constantly have to change the auto-complete for loops in most text editors. I may want to create a package for atom which can mod what atom does. 
